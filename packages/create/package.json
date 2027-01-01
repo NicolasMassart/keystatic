@@ -33,6 +33,6 @@
     "@types/tar": "^6.1.5",
     "node-fetch-native": "^1.2.0",
     "picocolors": "^1.0.0",
-    "tar": "^6.1.15"
+    "tar": "^8.2.2"
   }
 }
